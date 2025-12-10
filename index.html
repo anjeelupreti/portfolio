@@ -6,20 +6,13 @@
     <title>ANJEEL UPRETI - Software Engineer</title>
     <link rel="stylesheet" href="static/src/css/styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
-    <!-- 
 
-    TemplateMo 600 Prism Flux - Modified for ANJEEL UPRETI
 
-    https://templatemo.com/tm-600-prism-flux
-
-    -->
     <style>
-        /* Global Dark Background */
         body {
             background-color: #000000 !important;
         }
 
-        /* Hero Header Styling */
         .hero-header {
             min-height: 100vh;
             display: flex;
@@ -233,7 +226,6 @@
             letter-spacing: 2px;
         }
 
-        /* Floating code elements */
         .floating-code {
             position: absolute;
             font-family: 'Courier New', monospace;
@@ -267,7 +259,6 @@
             }
         }
 
-        /* HackerRank Certification Badge in Header */
        
 
         @keyframes badgeGlow {
@@ -286,11 +277,11 @@
     padding: 80px 20px;
     position: relative;
     overflow: hidden;
-    margin: 0 auto; /* Add this */
-    display: flex; /* Add this */
-    justify-content: center; /* Add this */
-    align-items: center; /* Add this */
-    flex-direction: column; /* Add this */
+    margin: 0 auto;
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    flex-direction: column; 
 }
         .carousel-container::before {
             content: '';
@@ -311,9 +302,9 @@
     perspective: 1200px;
     transform-style: preserve-3d;
     padding: 40px 0;
-    display: flex; /* Ensure this is present */
-    justify-content: center; /* Ensure this is present */
-    align-items: center; /* Ensure this is present */
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
 }
         .carousel-item {
     position: absolute;
@@ -326,7 +317,7 @@
     cursor: pointer;
     transform-origin: center center;
     animation: cardGlow 3s ease-in-out infinite alternate;
-    transform: translate(-50%, -50%); /* Add this to properly center */
+    transform: translate(-50%, -50%); 
 }
 
 
@@ -354,7 +345,6 @@
             z-index: 3;
         }
 
-        /* Make all sections darker */
         section:not(.hero-header):not(.carousel-container) {
             background-color: #000000;
         }
@@ -368,7 +358,6 @@
             border-top: 1px solid rgba(255, 255, 255, 0.03);
         }
 
-        /* Responsive design for hero */
         @media (max-width: 768px) {
             .hero-title {
                 font-size: 2.5rem;
@@ -406,7 +395,6 @@
             rgba(255, 255, 255, 0.05) 0%,
             transparent 50%);
 }
-        /* Updated HackerRank Certification Badge in Header */
 .hackerrank-badge {
     position: absolute;
     top: 20px;
@@ -478,14 +466,12 @@
     opacity: 0.9;
 }
 
-/* Certification icon */
 .hackerrank-badge::before {
     content: "";
     font-size: 1.1rem;
     filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.1));
 }
 
-/* Mobile responsive */
 @media (max-width: 768px) {
     .hackerrank-badge {
         position: relative;
@@ -505,7 +491,6 @@
     }
 }
 
-/* Dark mode consideration */
 @media (prefers-color-scheme: dark) {
     .hackerrank-badge {
         background: linear-gradient(135deg, #1a1a1a 0%, #222222 100%);
@@ -526,7 +511,7 @@
     .carousel-item {
         width: 350px;
         height: 480px;
-        transform: translate(-50%, -50%); /* Add this */
+        transform: translate(-50%, -50%); 
     }
 }
 
@@ -534,14 +519,13 @@
     .carousel-item {
         width: 300px;
         height: 460px;
-        transform: translate(-50%, -50%); /* Add this */
+        transform: translate(-50%, -50%); 
     }
 }
 
     </style>
 </head>
 <body>
-    <!-- Loading Screen -->
     <div class="loader" id="loader">
         <div class="loader-content">
             <div class="loader-prism">
@@ -553,7 +537,6 @@
         </div>
     </div>
 
-    <!-- Navigation Header -->
     <header class="header" id="header">
         <nav class="nav-container">
             <a href="#home" class="logo">
@@ -568,7 +551,6 @@
                 </span>
             </a>
             
-            <!-- Updated HackerRank Certification Badge -->
 <div class="hackerrank-badge">
     <div class="badge-content">
         <div class="badge-title">Software Engineer</div>
@@ -592,7 +574,6 @@
         </nav>
     </header>
 
-    <!-- NEW: Amazing Animated Hero Header -->
     <section class="hero-header" id="home">
         <div class="hero-content">
             <h1 class="hero-title">ANJEEL UPRETI</h1>
@@ -646,7 +627,6 @@
             </div>
         </div>
         
-        <!-- Floating Code Elements -->
         <div class="floating-code code-1">Python</div>
         <div class="floating-code code-2">Django</div>
         <div class="floating-code code-3">PostgreSQL</div>
@@ -654,7 +634,6 @@
         <div class="floating-code code-5">REST API</div>
     </section>
 
-    <!-- Certifications 3D Carousel Section -->
     <section class="carousel-container" id="certifications">
         <div class="carousel-container-inner">
             <div class="section-header">
@@ -663,7 +642,6 @@
             </div>
             
             <div class="carousel" id="carousel">
-                <!-- Carousel items will be generated by JavaScript -->
             </div>
             
             <div class="carousel-controls">
@@ -672,12 +650,10 @@
             </div>
             
             <div class="carousel-indicators" id="indicators">
-                <!-- Indicators will be generated by JavaScript -->
             </div>
         </div>
     </section>
 
-    <!-- Timeline Experience Section -->
     <section class="timeline-section" id="experience">
         <div class="timeline-container">
             <div class="section-header">
@@ -686,7 +662,6 @@
             </div>
             
             <div class="timeline">
-                <!-- Radiant Infotech -->
                 <div class="timeline-item">
                     <div class="timeline-content">
                         <div class="timeline-period">
@@ -710,7 +685,6 @@
                     </div>
                 </div>
 
-                <!-- Nepa Wholesale -->
                 <div class="timeline-item">
                     <div class="timeline-content">
                         <div class="timeline-period">
@@ -734,7 +708,6 @@
                     </div>
                 </div>
 
-                <!-- Pixeltail Studios -->
                 <div class="timeline-item">
                     <div class="timeline-content">
                         <div class="timeline-period">
@@ -757,7 +730,6 @@
                     </div>
                 </div>
 
-                <!-- Education -->
                 <div class="timeline-item">
                     <div class="timeline-content">
                         <div class="timeline-period">
@@ -783,7 +755,6 @@
         </div>
     </section>
 
-    <!-- Enhanced Skills Section - Technical Arsenal -->
     <section class="skills-section" id="skills">
         <div class="skills-container">
             <div class="section-header">
@@ -800,12 +771,10 @@
             </div>
 
             <div class="skills-hexagon-grid" id="skillsGrid">
-                <!-- Hexagonal skill items will be generated by JavaScript -->
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
     <section class="philosophy-section" id="about">
         <div class="philosophy-container">
             <div class="prism-line"></div>
@@ -846,7 +815,6 @@
         </div>
     </section>
 
-    <!-- Projects Section -->
     <section class="stats-section" id="projects">
         <div class="section-header">
             <h2 class="section-title">Featured Projects</h2>
@@ -896,7 +864,6 @@
         </div>
     </section>
 
-    <!-- Contact Section -->
     <section class="contact-section" id="contact">
         <div class="section-header">
             <h2 class="section-title">Get In Touch</h2>
@@ -964,7 +931,6 @@
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
             <div class="footer-brand">
